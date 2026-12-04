@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search Hub</title>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      padding: 24px; font-family: Arial, sans-serif; color: #202124;
+      background: linear-gradient(145deg, #eef4ff, #f8f9fa 55%, #f1f5ff);
+    }
+    main {
+      width: min(100%, 680px); text-align: center; padding: 42px 28px;
+      background: rgba(255,255,255,.92); border: 1px solid #e5e9f2;
+      border-radius: 28px; box-shadow: 0 18px 55px rgba(40,60,100,.10);
+    }
+    .mark {
+      width: 64px; height: 64px; margin: 0 auto 16px; border-radius: 20px;
+      display: grid; place-items: center; color: white; font-size: 34px;
+      font-weight: 700; background: linear-gradient(135deg,#4285f4,#34a853);
+    }
+    h1 { margin: 0 0 8px; font-size: clamp(30px, 6vw, 42px); }
+    .sub { margin: 0 0 28px; color: #5f6368; }
+    form {
+      display: flex; gap: 10px; padding: 7px; border: 1px solid #dfe3eb;
+      border-radius: 18px; background: white; box-shadow: 0 3px 12px rgba(0,0,0,.04);
+    }
+    input {
+      flex: 1; min-width: 0; border: 0; outline: 0; padding: 13px 14px;
+      font-size: 16px; background: transparent; color: #202124;
+    }
+    button {
+      border: 0; border-radius: 13px; padding: 0 20px; background: #1a73e8;
+      color: white; font-size: 15px; font-weight: 600; cursor: pointer;
+    }
+    button:hover { background: #155fc0; }
+    .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 28px; }
+    .links a {
+      text-decoration: none; color: #2459a6; background: #f1f5fc;
+      padding: 11px 16px; border-radius: 13px; font-size: 14px;
+    }
+    .links a:hover { background: #e5edfb; }
+    .note { margin: 28px 0 0; color: #777; font-size: 12px; line-height: 1.5; }
+    @media (max-width: 460px) {
+      main { padding: 32px 18px; }
+      form { flex-direction: column; }
+      button { padding: 13px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="mark" aria-hidden="true">S</div>
+    <h1>Search Hub</h1>
+    <p class="sub">A simple place to start browsing</p>
+    <form action="https://www.google.com/search" method="get">
+      <input type="search" name="q" placeholder="Search the web with Google" aria-label="Search Google" required>
+      <button type="submit">Search</button>
+    </form>
+    <nav class="links" aria-label="Quick links">
+      <a href="https://www.google.com/">Google</a>
+      <a href="https://www.youtube.com/">YouTube</a>
+      <a href="https://maps.google.com/">Maps</a>
+      <a href="https://news.google.com/">News</a>
+    </nav>
+    <p class="note">Searches open Google's website. This page does not sign you into an account or change device or network settings. School device and network rules may still apply.</p>
+  </main>
+</body>
+</html>
